@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-rose-gold: #b76e79;
+  --color-rose-gold-light: #d19ca5;
+  --color-soft-pink: #fdf2f6;
+  --color-warm-beige: #fbf9f6;
+  --color-charcoal: #2d2a2a;
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --animate-bounce-slow: bounce-slow 3s infinite;
+  
+  @keyframes bounce-slow {
+    0%, 100% { transform: translateY(-5%); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+    50% { transform: translateY(0); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+  }
+}
+
+@layer base {
+
+  body {
+    @apply font-sans bg-warm-beige text-charcoal antialiased selection:bg-rose-gold selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
